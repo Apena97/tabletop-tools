@@ -148,3 +148,8 @@ return (
 function getStrikeDamage(attack, ac, damage) {
   // TODO
 }
+return doesStrikeHit(attack, ac)
+  ? doesStrikeCrit(attack, ac)
+    ? damage * 2
+    : damage
+  : 0;
