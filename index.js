@@ -8,6 +8,7 @@
 function canCastSpell(isSpellPrepared, hasScroll) {
   // TODO
 }
+return isSpellPrepared || hasScroll;
 
 /**
  * A creature is hidden from an observer if it is actively hiding
@@ -19,6 +20,7 @@ function canCastSpell(isSpellPrepared, hasScroll) {
 function isHidden(hiding, aware) {
   // TODO
 }
+return hiding || !aware;
 
 /**
  * A strike hits if the attack value is greater than or equal
