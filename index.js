@@ -129,6 +129,11 @@ return damage >= 2 * maxHp ? -1 : Math.max(0, currentHp - damage);
 function canSee(light, vision) {
   // TODO
 }
+return (
+  vision === "dark" ||
+  (vision === "low-light" && light !== "dark") ||
+  light === "bright"
+);
 
 /**
  * A strike deals damage if it hits, unless the strike is a critical hit,
