@@ -99,6 +99,7 @@ return {
 function getCoverBonus(behindObstacle, takingCover) {
   // TODO
 }
+return behindObstacle ? (takingCover ? 4 : 2) : 0;
 
 /**
  * A creature's current hit points (HP) is reduced by taking damage.
@@ -115,6 +116,7 @@ function getCoverBonus(behindObstacle, takingCover) {
 function getRemainingHp(maxHp, currentHp, damage) {
   // TODO
 }
+return damage >= 2 * maxHp ? -1 : Math.max(0, currentHp - damage);
 
 /**
  * All creatures can see in bright light.
