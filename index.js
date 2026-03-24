@@ -32,6 +32,7 @@ return hiding || !aware;
 function doesStrikeHit(attack, ac) {
   // TODO
 }
+return attack >= ac;
 
 /**
  * A strike is a critical hit if the attack value is at least
