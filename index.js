@@ -44,6 +44,7 @@ return attack >= ac;
 function doesStrikeCrit(attack, ac) {
   // TODO
 }
+return attack >= ac + 10;
 
 /**
  * A creature can restore hit points (HP) by healing,
@@ -56,6 +57,7 @@ function doesStrikeCrit(attack, ac) {
 function heal(maxHp, currentHp, healAmount) {
   // TODO
 }
+return Math.min(maxHp, currentHp + healAmount);
 
 /**
  * When a character uses a skill they have proficiency in,
