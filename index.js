@@ -78,6 +78,13 @@ return Math.min(maxHp, currentHp + healAmount);
 function getProficiencyBonus(level, rank) {
   // TODO
 }
+return {
+  untrained: 0,
+  trained: level + 2,
+  expert: level + 4,
+  master: level + 6,
+  legendary: level + 8,
+};
 
 /**
  * A creature can get a bonus to its armor class (AC) by taking cover.
